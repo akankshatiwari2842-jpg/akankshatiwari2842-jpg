@@ -8,6 +8,7 @@ I enjoy building responsive, practical web applications and learning how fronten
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
+| [Digital Skill Swap Platform](https://github.com/akankshatiwari2842-jpg/digital-skill-swap-platform) | Collaborative learning, rule-based matching and swap request workflow with local persistence | HTML, CSS, JavaScript, Node.js, Express, optional MongoDB |
 | [Nexus AI Sandbox](https://github.com/akankshatiwari2842-jpg/nexus-ai-sandbox) | Educational AI workspace prototype with prompt modes, Markdown output and an Express API | React, Vite, Tailwind CSS, Node.js, Express |
 | [Apex Auto Advisor](https://github.com/akankshatiwari2842-jpg/apex-auto-advisor) | Interactive car recommendation and comparison frontend | HTML, CSS, JavaScript |
 | [OmniCalc Workspace](https://github.com/akankshatiwari2842-jpg/omnicalc-workspace) | Scientific calculator, graphing and utility dashboard | HTML, CSS, JavaScript, Chart.js |
